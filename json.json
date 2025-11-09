@@ -1,0 +1,9 @@
+[
+  {
+    "order_name": "",
+    "order_id": "",
+    "price": "",
+    "List_of_drinks": ["Cola", "Pepsi", "Dark'n'Stormy"],
+    "Order_extras": ["Nødder", "Salt", "Kaffe"]
+  }
+]
